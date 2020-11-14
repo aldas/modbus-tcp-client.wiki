@@ -1,1 +1,3 @@
-Welcome to the modbus-tcp-client wiki!
+# FAQ
+
+1. [Debugging guide](Debugging-guide.md)

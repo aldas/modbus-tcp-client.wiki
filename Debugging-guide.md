@@ -73,8 +73,10 @@ Try these 2 variants:
 
 For Windows/Linux GUI users there is [WireShark](https://www.wireshark.org/)
 
-Example captured traffic:
+* [Youtube tutorial](https://youtu.be/TkCSr30UojM)
 
+Example of captured traffic for modbus timeout:
+![problem with timeout](tcp_modbus_sequence_desc.png)
 
 
 For Linux command line I recommend [TCPDUMP](https://www.tcpdump.org/manpages/tcpdump.1.html)
