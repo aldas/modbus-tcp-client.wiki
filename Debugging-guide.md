@@ -26,6 +26,19 @@ Make request to modbus with Read Holding Register request. If one of it works - 
 Using 2 different network codes:
 
 * [examples/fc3.php](https://github.com/aldas/modbus-tcp-client/blob/master/examples/fc3.php) - uses this library networking code
+    
+    Example output (tells us what was sent, what was received):
+    ```
+    2020-11-14 20:46:50.900994: [debug] msg: "Connected"
+    2020-11-14 20:46:50.918577: [debug] msg: "Data sent", data: array (
+      1 => '19ed00000006000301000006',
+    )
+    2020-11-14 20:46:50.918623: [debug] msg: "Polling data"
+    2020-11-14 20:46:50.918644: [debug] msg: "Stream 31 @ index: 0 received data: ", data: array (
+      1 => '19ed0000000f00030c000000000000000000000000',
+    )
+    ```
+
 * [examples/example_parallel_requests_reactphp.php](https://github.com/aldas/modbus-tcp-client/blob/master/examples/example_parallel_requests_reactphp.php) - uses ReactPHP for networking and this library for packets
 
 ## 2. Try another modbus client 
