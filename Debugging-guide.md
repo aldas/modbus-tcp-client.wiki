@@ -69,7 +69,7 @@ Try these 2 variants:
 * start simulator on another machine/server - this will tell you if you can make requests out of this host over network.
 
 
-## Sniff network traffic to see what is actually send/received
+## Capture network traffic to see what is actually send/received
 
 For Windows/Linux GUI users there is [WireShark](https://www.wireshark.org/)
 
