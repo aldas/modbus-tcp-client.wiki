@@ -87,7 +87,7 @@ Try these 2 variants:
 For Windows/Linux GUI users there is [WireShark](https://www.wireshark.org/)
 
 * [Youtube tutorial](https://youtu.be/TkCSr30UojM)
-* useful capture filter `tcp && ip.addr == xxx.xxx.xxx.xxx`
+* useful capture filter `ip.addr == xxx.xxx.xxx.xxx`
 
 Example of captured traffic for modbus timeout:
 ![problem with timeout](tcp_modbus_sequence_desc.png)
