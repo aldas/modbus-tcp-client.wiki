@@ -1,3 +1,3 @@
 # FAQ
 
-1. [Debugging guide](Debugging-guide.md)
+1. [Debugging guide](Debugging-guide)
