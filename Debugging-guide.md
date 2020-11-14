@@ -25,14 +25,14 @@ Make request to modbus with Read Holding Register request. If one of it works - 
 
 Using 2 different network codes:
 
-* [examples/fc3.php](examples/fc3.php) - uses this library networking code
-* [/examples/example_parallel_requests_reactphp.php](/examples/example_parallel_requests_reactphp.php) - uses ReactPHP for networking and this library for packets
+* [examples/fc3.php](https://github.com/aldas/modbus-tcp-client/examples/fc3.php) - uses this library networking code
+* [examples/example_parallel_requests_reactphp.php](https://github.com/aldas/modbus-tcp-client/examples/example_parallel_requests_reactphp.php) - uses ReactPHP for networking and this library for packets
 
 ## 2. Try another modbus client 
 
 Make same request with different client - if other clients work then it is not probably this client issue
 
-[Modpoll Modbus Simulator](https://www.modbusdriver.com/modpoll.html) is command line modbus client that has both Windows and Linux executables. To send same request as [examples/fc3.php](examples/fc3.php) use following command
+[Modpoll Modbus Simulator](https://www.modbusdriver.com/modpoll.html) is command line modbus client that has both Windows and Linux executables. To send same request as [examples/fc3.php](https://github.com/aldas/modbus-tcp-client/examples/fc3.php) use following command
 
 ```
 ./modpoll -m tcp -a 1 -r 256 -c 6 -t 4 -1 -o 10 xxx.xxx.xxx.xxx
@@ -65,7 +65,7 @@ Can't reach server/slave! Check TCP/IP and firewall settings.
 Make request to another modbus server. It could be that your modbus server is behaving wrong or you have network problems. [Diagslave Modbus Simulator](https://www.modbusdriver.com/diagslave.html) works for Win/Linux. 
 
 Try these 2 variants:
-* start modbus server simulator on same machine/server by `./diagslave -m tcp -p 5020` suitable to be used with [examples/fc3.php](examples/fc3.php) - this will tell you if clients or and you can atleast make request on same host machine.
+* start modbus server simulator on same machine/server by `./diagslave -m tcp -p 5020` suitable to be used with [examples/fc3.php](https://github.com/aldas/modbus-tcp-client/examples/fc3.php) - this will tell you if clients or and you can atleast make request on same host machine.
 * start simulator on another machine/server - this will tell you if you can make requests out of this host over network.
 
 
