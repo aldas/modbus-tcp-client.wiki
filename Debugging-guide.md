@@ -72,7 +72,12 @@ Try these 2 variants:
 ## Sniff network traffic to see what is actually send/received
 
 For Windows/Linux GUI users there is [WireShark](https://www.wireshark.org/)
-For Linux command line I recommend TCPDUMP
+
+Example captured traffic:
+
+
+
+For Linux command line I recommend [TCPDUMP](https://www.tcpdump.org/manpages/tcpdump.1.html)
 
 * `sudo yum install tcpdump`
 * `sudo apt install tcpdump`
@@ -80,9 +85,10 @@ For Linux command line I recommend TCPDUMP
 See https://danielmiessler.com/study/tcpdump/ for examples and guide
 
 Example listen `enp7s0` ethernet interface for traffic to/from `192.168.1.100`:
+
 `sudo tcpdump -i enp7s0 -X host 192.168.1.100 and port 502`
 
-or sniff request send to localhost:5020 (diagslave server)
+or sniff request send to localhost:5020 (diagslave server started by `./diagslave -m tcp -p 5020`)
 
 `sudo tcpdump -i lo -X port 5020`
 
