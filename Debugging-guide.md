@@ -162,5 +162,6 @@ Full packet:
         0x0020:  8018 0080 fe34 0000 0101 080a 5d29 6d7c  .....4......])m|
         0x0030:  5d29 6d6a 19ed 0000 0006 0003 0100 0006  ])mj............
 ```
+See this for [Read holding register packet structure](https://github.com/aldas/modbus-tcp-client/blob/5d554413342835fcf3562c2cdcff01fb46c92f25/src/Packet/ModbusFunction/ReadHoldingRegistersRequest.php#L16)
 
 I would recommend copying complete flow - from creating tcp connection to connection close and paste it into issue. This would help diagnose problems. In case of timeouts seeing when connection is closed and who closes connections is important.
