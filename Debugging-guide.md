@@ -153,7 +153,7 @@ Output:
 0 packets dropped by kernel
 ```
 
-Actual FC3 request bytes are `6d6a 19ed 0000 0006 0003 0100 0006`
+Actual FC3 request bytes are `19ed 0000 0006 0003 0100 0006`
 Full packet:
 ```
 22:46:50.918540 IP localhost.37040 > localhost.5020: Flags [P.], seq 1:13, ack 1, win 128, options [nop,nop,TS val 1562996092 ecr 1562996074], length 12
