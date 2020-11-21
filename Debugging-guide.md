@@ -176,6 +176,16 @@ Full packet:
         0x0020:  8018 0080 fe34 0000 0101 080a 5d29 6d7c  .....4......])m|
         0x0030:  5d29 6d6a 19ed 0000 0006 0003 0100 0006  ])mj............
 ```
-See this for [Read holding register packet structure](https://github.com/aldas/modbus-tcp-client/blob/5d554413342835fcf3562c2cdcff01fb46c92f25/src/Packet/ModbusFunction/ReadHoldingRegistersRequest.php#L16)
+See this for [Read holding register packet structure](https://github.com/aldas/modbus-tcp-client/blob/5d554413342835fcf3562c2cdcff01fb46c92f25/src/Packet/ModbusFunction/ReadHoldingRegistersRequest.php#L16). Each Request and Response class contains packet structure explanation.
+
+So bytes `19ed 0000 0006 0003 0100 0006` is translated to Modbus packet as:
+
+* `19 ed` - transaction id (2 bytes)
+* `00 00` - protocol id (2 bytes)
+* `00 06` - number of bytes in the message (PDU = ProtocolDataUnit) to follow (2 bytes)
+* `00` unit id (1 byte)
+* `03` function code (1 byte)
+* `01 00` - start address (2 bytes)
+* `00 06` - holding registers quantity to return (2 bytes)
 
 I would recommend copying complete flow - from creating tcp connection to connection close and paste it into issue. This would help diagnose problems. In case of timeouts seeing when connection is closed and who closes connections is important.
